@@ -9,8 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://lyrxqss.atabook.org">atabook</a>
+  <a href="https://lyrxqss.atabook.org">atabook</a>  <p align="center">
+  <a href="https://f4deds0ul.straw.page">strawpage</a>
 </p> 
- 
+</p> 
+
 
 <p align="center"![Profile Views](https://komarev.com/ghpvc/?username=lyrxqss&color=green&label=delusus)
