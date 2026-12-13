@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lyrxqss.atabook.org">atabook</a>  <p align="center">
-  <a href="https://f4deds0ul.straw.page">strawpage</a>
+<p align="center">  
+   <a href="https://f4deds0ul.straw.page">strawpage</a>     <a href="https://rentry.co/notdeadyetz">rentry</a>   <a href="https://lyrxqss.atabook.org">atabook</a>
 </p> 
 </p> 
 
